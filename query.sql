@@ -20,6 +20,3 @@ UPDATE commandes set
 -- 8c. Supprimer cette même commande.
 
 
--- UPDATE table_name
--- SET column1 = value1, column2 = value2, ...
--- WHERE condition;
